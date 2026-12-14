@@ -1340,3 +1340,65 @@ section[id] {
     gap: 1.75rem;
   }
 }
+
+/* ========================================
+   Curves (December 2026)
+   Two rules, applied everywhere.
+   1. Every photo, video, screenshot, and player has the same soft corner.
+   2. The home page opens and closes on the same long arc.
+   Deleting this whole block returns the site to square corners.
+   ======================================== */
+:root {
+  --corner: 1rem;
+}
+
+/* Rule 1: one corner for all media, no exceptions */
+.split-media img,
+.split-media img.screenshot,
+.content-section img.lab-photo,
+.content-section img.wide-photo,
+.content-section img.portrait,
+.content-section img.screenshot-frame,
+.singing-gallery img,
+.shot-row img,
+.video-embed,
+.timeline-frame,
+.content-section iframe.podcast-player,
+.callout-note {
+  border-radius: var(--corner);
+}
+
+/* Rule 2: the long arc. The hero photo's inner edge bows toward the text. */
+.hero.hero-split .hero-media img {
+  clip-path: ellipse(100% 120% at 100% 50%);
+}
+
+/* The closing photo rises on the same arc */
+.work-strip:has(+ .photo-band) {
+  padding-bottom: 7rem;
+}
+
+.work-strip + .photo-band {
+  margin-top: -3.5rem;
+  clip-path: ellipse(110% 100% at 50% 100%);
+}
+
+@media (max-width: 860px) {
+  /* On a phone the photo sits above the text, so the arc is its lower edge */
+  .hero.hero-split .hero-media img {
+    clip-path: ellipse(130% 100% at 50% 0%);
+  }
+
+  .hero.hero-split .photo-credit.on-image {
+    bottom: 1.5rem;
+  }
+
+  .work-strip:has(+ .photo-band) {
+    padding-bottom: 4.5rem;
+  }
+
+  .work-strip + .photo-band {
+    margin-top: -2rem;
+    clip-path: ellipse(130% 100% at 50% 100%);
+  }
+}
