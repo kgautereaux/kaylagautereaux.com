@@ -42,7 +42,7 @@ The portal is written in Python and uses the Claude API from Anthropic, with Sup
 
 ![](images/card-research.jpg){.lab-photo .screenshot-frame fig-alt="The research archive homepage, showing a network of research topics"}
 
-The archive holds the studies our graduate vocal pedagogy students have completed at Boston Conservatory at Berklee, 35 so far, from 2022 to 2026, across 17 topics. It gives any student beginning thesis research in vocal pedagogy, at Boston Conservatory or elsewhere, a clear starting point and models to learn from. Each study has the author's own abstract, a figure from their thesis, and the thesis itself to download, and readers can search the catalog and follow a topic across cohorts. I built the archive with Claude, Anthropic's AI model, and maintain it the same way.
+The archive holds the studies our graduate vocal pedagogy students have completed at Boston Conservatory at Berklee since 2022, grouped by topic. It gives any student beginning thesis research in vocal pedagogy, at Boston Conservatory or elsewhere, a clear starting point and models to learn from. Each study has the author's own abstract, a figure from their thesis, and the thesis itself to download, and readers can search the catalog and follow a topic across cohorts. I built the archive with Claude, Anthropic's AI model, and maintain it the same way.
 
 [Go to the research archive](https://research.kaylagautereaux.com){.cta-button}
 
