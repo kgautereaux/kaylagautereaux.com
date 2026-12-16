@@ -35,7 +35,7 @@ I teach voice, I teach people how to teach voice, and I research how it all work
 :::
 
 ::: {.stat}
-[33]{.stat-big}
+[35]{.stat-big}
 [graduate studies in the public research archive]{.stat-note}
 :::
 
@@ -76,7 +76,7 @@ In this episode of Berklee Office Hours, I talk about what singing does for our 
 ::: {.split-text}
 ## Research
 
-Since 2022 I have led research in Boston Conservatory's graduate vocal pedagogy degrees. Our students' theses are collected in a public archive of 33 studies, searchable by topic, with data you can explore yourself. In one, Brianna Meikle recorded the heart rates of both the singers and the audition panel during mock auditions.
+Since 2022 I have led research in Boston Conservatory's graduate vocal pedagogy degrees. Our students' theses are collected in a public archive of 35 studies, searchable by topic, each with the author's abstract, a figure from the thesis, and the thesis to download. In one, Brianna Meikle recorded the heart rates of both the singers and the audition panel during mock auditions.
 
 [Go to the research archive →](https://research.kaylagautereaux.com)
 :::
