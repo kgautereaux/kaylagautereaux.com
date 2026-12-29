@@ -30,8 +30,8 @@ I teach voice, I teach people how to teach voice, and I research how it all work
 ::: {.stats-strip .column-screen}
 
 ::: {.stat}
-[35]{.stat-big}
-[conference presentations by program alumni since 2022]{.stat-note}
+[27]{.stat-big}
+[conference presentations co-authored with students I advised, since 2022]{.stat-note}
 :::
 
 ::: {.stat}

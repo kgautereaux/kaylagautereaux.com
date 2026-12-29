@@ -37,7 +37,7 @@ At the end of the spring, students teach a fifteen-minute lesson and then talk t
 
 ![](images/card-research.jpg){.lab-photo .screenshot-frame fig-alt="The research archive homepage, showing a network of research topics"}
 
-MFA students spend three semesters on an original thesis, from the first question through data collection, analysis, and defense. They work in our voice science lab, which has acoustic analysis in Praat, heart rate and respiration monitoring, and Python data pipelines, and every study goes through institutional review board (IRB) review. Since 2022, alumni of the program have given 35 conference presentations, including 19 at the Voice Foundation, 7 at the Pan American Vocology Association, and 6 at the National Association of Teachers of Singing (NATS). Their theses are collected in a public [research archive](https://research.kaylagautereaux.com).
+MFA students spend three semesters on an original thesis, from the first question through data collection, analysis, and defense. They work in our voice science lab, which has acoustic analysis in Praat, heart rate and respiration monitoring, and Python data pipelines, and every study goes through institutional review board (IRB) review. Since 2022, I have co-authored 27 conference presentations with students I advised, 22 of them at the Voice Foundation. Their theses are collected in a public [research archive](https://research.kaylagautereaux.com).
 
 ### After graduation
 
