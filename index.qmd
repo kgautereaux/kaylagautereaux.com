@@ -31,7 +31,7 @@ I teach voice, I teach people how to teach voice, and I research how it all work
 
 ::: {.stat}
 [27]{.stat-big}
-[conference presentations co-authored with students I advised, since 2022]{.stat-note}
+[student research presentations I advised and co-authored, since 2022]{.stat-note}
 :::
 
 ::: {.stat}
@@ -76,9 +76,13 @@ In this episode of Berklee Office Hours, I talk about what singing does for our 
 ::: {.split-text}
 ## Research
 
-Since 2022 I have led research in Boston Conservatory's graduate vocal pedagogy degrees. Our students' theses are collected in a public archive, searchable by topic, each with the author's abstract, a figure from the thesis, and the thesis to download. In one, Brianna Meikle recorded the heart rates of both the singers and the audition panel during mock auditions.
+Much of my own research is about breathing for singing. I lead Berklee Breathes with Ian Howell, a large-scale study of how singers breathe across classical, musical theater, and contemporary styles, funded by a Newbury Comics Faculty Fellowship for 2027. Ian and I presented our work on visualizing respiration with RespTrack at the National Association of Teachers of Singing (NATS) national conference in 2026.
+
+Since 2022 I have also led research in Boston Conservatory's graduate vocal pedagogy degrees. Our students' theses are collected in a public archive, searchable by topic, each with the author's abstract, a figure from the thesis, and the thesis to download. In one, Brianna Meikle recorded the heart rates of both the singers and the audition panel during mock auditions.
 
 [Go to the research archive →](https://research.kaylagautereaux.com)
+
+[My presentations and publications →](speaking.qmd#presentations-and-publications)
 :::
 
 ::: {.split-media}
